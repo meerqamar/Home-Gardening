@@ -1,0 +1,215 @@
+/* --------------------
+   CSS Variables (Theme)
+-------------------- */
+:root {
+    --bg-light: #f8f8f8;
+    --bg-dark: #333;
+    --text-color: #111;
+    --gray-border: #ddd;
+    --accent: #5dde62; /* green for highlights */
+  }
+  
+  /* --------------------
+     Base Styles
+  -------------------- */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    background: var(--bg-light);
+    color: var(--text-color);
+    line-height: 1.6;
+  }
+  
+  /* Containers */
+  .container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 2rem 0;
+  }
+  
+  /* Headings */
+  h1, h2 {
+    margin-bottom: 1rem;
+    text-align: center;
+    color: var(--bg-dark);
+  }
+  
+  p {
+    margin-bottom: 1rem;
+  }
+  
+  /* --------------------
+     Navigation Bar
+  -------------------- */
+  .navbar {
+    background: var(--bg-dark);
+    padding: 1rem 0;
+  }
+  
+  .logo {
+    color: white;
+    font-size: 1.5rem;
+  }
+  
+  .nav-menu {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 0.5rem;
+  }
+  
+  .nav-link {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+  }
+  
+  .nav-link:hover,
+  .nav-link:focus {
+    color: var(--accent);
+    outline: none;
+  }
+  
+  /* --------------------
+     Intro Section
+  -------------------- */
+  .intro-section {
+    text-align: center;
+    padding: 3rem 0;
+    background: #eee;
+    border-bottom: 1px solid var(--gray-border);
+  }
+  
+  .intro-section h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+  
+  /* --------------------
+     Featured Plants
+  -------------------- */
+  .featured-plants h2 {
+    margin-bottom: 2rem;
+  }
+  
+  .plants-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+  }
+  
+  .plant-card {
+    border: 1px solid var(--gray-border);
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: center;
+    background: white;
+    transition: transform 0.3s ease;
+  }
+  
+  .plant-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    filter: grayscale(100%);
+    transition: filter 0.5s ease;
+  }
+  
+  .plant-card:hover img {
+    filter: grayscale(0%);
+  }
+  
+  .plant-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent);
+  }
+  
+  .plant-card figcaption {
+    padding: 0.8rem;
+    font-size: 0.95rem;
+  }
+  
+  /* --------------------
+     Gallery Section
+  -------------------- */
+  .gallery-section h2 {
+    margin-bottom: 2rem;
+  }
+  
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1rem;
+  }
+  
+  .gallery-grid figure {
+    border: 1px solid var(--gray-border);
+    border-radius: 6px;
+    overflow: hidden;
+    background: white;
+    text-align: center;
+  }
+  
+  .gallery-grid img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    filter: grayscale(100%);
+    transition: filter 0.5s ease;
+  }
+  
+  .gallery-grid img:hover {
+    filter: grayscale(0%);
+  }
+  
+  .gallery-grid figcaption {
+    padding: 0.5rem;
+    font-size: 0.9rem;
+  }
+  
+  /* --------------------
+     Footer
+  -------------------- */
+  .site-footer {
+    background: var(--bg-dark);
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+    font-size: 0.9rem;
+  }
+  
+  /* --------------------
+     Accessibility Focus
+  -------------------- */
+  a:focus, button:focus {
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
+  }
+  
+  /* --------------------
+     Responsive Adjustments
+  -------------------- */
+  @media (max-width: 600px) {
+    .nav-menu {
+      flex-direction: column;
+      gap: 1rem;
+    }
+  
+    .intro-section h2 {
+      font-size: 1.5rem;
+    }
+  
+    .plant-card img, .gallery-grid img {
+      height: 180px;
+    }
+  }
+  

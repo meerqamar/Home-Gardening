@@ -1,0 +1,228 @@
+:root{
+    --bg-light: #f8f8f8;
+    --bg-dark: #333;
+    --text-color: #111;
+    --gray-border: #ddd;
+    --accent: #54c758; /* green for highlights */
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: sans-serif;
+    background: var(--bg-light);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+  .container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 2rem 0;
+  }
+  
+a{
+    text-decoration: none;
+    display: inline-block;
+    color: var(--primary-text-color)
+}   
+ul{
+    list-style: none;
+}
+h1, h2 {
+    margin-bottom: 1rem;
+    text-align: center;
+    color: var(--bg-dark);
+  }   
+
+/* Navigation menue */
+
+/* logo first */
+.logo {
+    font-size: 2rem;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+  }
+  
+  .logo span {
+    color: var(--accent) !important ;
+    margin-top: -4px;
+  }
+/* nav bar */
+.navbar {
+    background: var(--bg-dark);
+    padding: 1rem 0;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 7rem;
+    margin-top: 1rem;
+    transition: color 0.3s ease-in-out;
+}
+.nav-link:hover,
+.nav-link:focus{
+    color: var(--accent);
+    animation: grow 0.7s ease-in-out forwards;
+}
+@keyframes grow {
+    from{
+        transform: scale(1);
+    }
+    to{
+        transform: scale(1.35);
+    }
+}
+.nav-link {
+    color: white;
+    text-decoration: none;
+    font-size: 1.6vw;
+    font-weight: bold;
+    transition: color 0.3s ease-in-out;
+  }
+
+
+  /* Intro Section */
+
+.intro-section {
+    text-align: center;
+    padding: 3rem 0;
+    background: #eee;
+    border-bottom: 1px solid var(--gray-border);
+    font-size: 1.5vw;
+}
+
+/* ----------------------------------------- */
+
+
+/* 5 easy growing plants section */
+
+.featured-plants h2{
+    font-size: 2.24vw;
+}
+
+.plants-grid{
+    display: flex;
+    flex-direction: column;
+    
+}
+.plants-grid img{
+    
+    height: auto;
+    width: 50vw;
+
+}
+.plant-card {
+    display: flex;
+    gap: 2rem;
+    border-bottom: 1px solid var(--gray-border);
+    padding-bottom: 1.5rem;
+    margin-top: 2rem;
+  }
+
+.plant-card h3{
+    font-size: 1.5vw;
+}
+.plantcardtips{
+    font-size: 1.25rem;
+}
+/* ------------------------------- */
+  
+
+/* Image section settings */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(24rem, 1fr)); 
+    gap: 0.5rem;
+  }
+/* Image section heading */
+.gallery-section h2{
+    font-size: 2.3vw;
+}
+
+/* Images setting */
+  .gallery-grid img {
+    width: 100%;
+    height: auto;      
+    border-radius: 4px;
+  }
+
+/* ----------------------------------------------- */
+
+
+/* Video section */
+.video-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(600px,1fr));
+    margin: 2vw;
+}
+.video-section video{
+  width: 90%;
+  border-radius: 6px;
+  height: 80vh;
+  margin: 1vw;
+  border: 5px solid var(--bg-dark);
+}
+
+/* ----------------------------------- */
+
+/* footer section */
+.footer{
+  background-color: var(--bg-dark);
+  color:white;
+}
+
+
+/* for responsive design */
+  @media (max-width: 900px) {
+    .nav-menu {
+      gap: 2rem;
+    }
+    .plant-card {
+      flex-direction: column;
+      text-align: center;
+    }
+    .plants-grid img {
+      width: 100%;
+    }
+    .plant-card h3{
+        font-size: 6vw !important;
+    }
+    .featured-plants h2{
+        font-size: 1.3rem;
+    }
+  }
+  
+  @media (max-width: 600px) {
+    .nav-menu {
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+    }
+    .intro-section {
+      font-size: 1rem;
+      padding: 2rem 1rem;
+    }
+    .plant-card {
+      flex-direction: column;
+      text-align: center;
+    }
+    .plant-card h3 {
+      margin-top: 1rem;
+    }
+    .plant-card h3{
+        font-size: 6vw !important;
+    }
+    .featured-plants h2{
+        font-size: 1.3rem;
+    }
+  }
